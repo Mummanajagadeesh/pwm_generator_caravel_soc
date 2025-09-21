@@ -1,8 +1,8 @@
-CARAVEL_ROOT: /usr/caravel_user_project/caravel
-MCW_ROOT: /usr/caravel_user_project/mgmt_core_wrapper
+CARAVEL_ROOT: /home/jagadeesh97/pwm_generator_caravel_soc/caravel
+MCW_ROOT: /home/jagadeesh97/pwm_generator_caravel_soc/mgmt_core_wrapper
 PDK: sky130A
-PDK_ROOT: /usr/pdk
-USER_PROJECT_ROOT: /usr/caravel_user_project
+PDK_ROOT: /home/jagadeesh97/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af
+USER_PROJECT_ROOT: /home/jagadeesh97/pwm_generator_caravel_soc
 caravan: false
 clk: 25
 emailto:

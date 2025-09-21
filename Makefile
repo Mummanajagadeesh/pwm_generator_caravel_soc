@@ -109,8 +109,11 @@ simenv:
 simenv-cocotb:
 	docker pull chipfoundry/dv:cocotb
 
-.PHONY: setup
+ifdef SKIP_PDK
+setup: check_dependencies install check-env install_mcw openlane setup-timing-scripts setup-cocotb precheck
+else
 setup: check_dependencies install check-env install_mcw openlane pdk-with-ciel setup-timing-scripts setup-cocotb precheck
+endif
 
 # Openlane
 
